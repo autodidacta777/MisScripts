@@ -1,0 +1,137 @@
+--- Starting log [[WIN_USER_FOLDER]\OneDrive\Escritorio\juegos-moviles-unity-322403af13af133a2b4242c286698a811e8f78e0\Warzone 2100\logs\WZlog-1112_164428.txt]---
+info    |16:44:30: [wzChangeFullscreenDisplayMode:2058] Changing fullscreen mode to [0] 1366x768
+info    |16:45:15: [gameLoad:3670] loading: wrf/cam1/cam1a.gam
+info    |17:08:11: [gameLoad:3670] loading: wrf/cam1/cam1b.gam
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventDroidIdle:1171] Scripts not initialized yet
+info    |17:27:41: [triggerEventDroidIdle:1171] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1171 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:41: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:27:41: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:27:42: [gameLoad:3670] loading: wrf/cam1/sub1-1.gam
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventDroidIdle:1171] Scripts not initialized yet
+info    |17:38:55: [triggerEventDroidIdle:1171] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1171 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:55: [triggerEventSeen:1400] Scripts not initialized yet
+info    |17:38:55: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |17:38:56: [gameLoad:3670] loading: wrf/cam1/sub1-2.gam
+info    |17:42:10: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 2_2023-11-12_171817.gam

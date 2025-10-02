@@ -1,0 +1,27 @@
+//@version=5
+indicator("RSI con Señales en el RSI", overlay=false)
+
+// Parámetros de Entrada
+rsi_length = input.int(14, title="Periodo RSI")
+overbought_level = input.int(70, title="Nivel de Sobrecompra")
+oversold_level = input.int(30, title="Nivel de Sobreventa")
+
+// Cálculo del RSI
+rsi_value = ta.rsi(close, rsi_length)
+
+// Señales de Entrada
+buy_signal = ta.crossover(rsi_value, oversold_level)
+sell_signal = ta.crossunder(rsi_value, overbought_level)
+
+// Dibujar el RSI en el panel
+plot(rsi_value, title="RSI", color=color.blue, linewidth=2)
+hline(overbought_level, "Sobrecompra", color=color.red, linestyle=hline.style_dotted)
+hline(oversold_level, "Sobreventa", color=color.green, linestyle=hline.style_dotted)
+
+// Ajustar señales a los niveles 30 y 70
+plotshape(series=buy_signal ? oversold_level : na, location=location.absolute, color=color.green, style=shape.triangledown, title="Señal de Compra", text="BUY", size=size.small)
+plotshape(series=sell_signal ? overbought_level : na, location=location.absolute, color=color.red, style=shape.triangleup, title="Señal de Venta", text="SELL", size=size.small)
+
+// Alertas
+alertcondition(buy_signal, title="Alerta de Compra", message="RSI ha cruzado por encima del nivel de sobreventa")
+alertcondition(sell_signal, title="Alerta de Venta", message="RSI ha cruzado por debajo del nivel de sobrecompra")

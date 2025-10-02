@@ -1,0 +1,14 @@
+--- Starting log [[WIN_USER_FOLDER]\OneDrive\Escritorio\Nueva carpeta\juegos-moviles-unity-322403af13af133a2b4242c286698a811e8f78e0\Warzone 2100\logs\WZlog-0628_180547.txt]---
+info    |18:05:48: [wzChangeFullscreenDisplayMode:2058] Changing fullscreen mode to [0] 1366x768
+info    |18:49:43: [gameLoad:3670] loading: wrf/cam1/cam1a.gam
+info    |19:00:11: [run:7026] Switching map: Stone-Jungle-v3w-T1 (builtin: 0)
+info    |19:01:41: [startMultiplayerGame:6166] startMultiplayerGame
+info    |19:01:42: [SendFireUp:4789] Sending NET_FIREUP
+info    |19:01:44: [gameLoad:3670] loading: multiplay/maps/10c-Stone-Jungle-v3w.gam
+info    |19:01:50: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230628_190150_skirmish.wzrp".
+info    |19:28:35: [displayGameOver:334] Game ended (duration: 1605)
+info    |19:29:07: [run:7026] Switching map: Stone-Jungle-v3w-T1 (builtin: 0)
+info    |19:30:08: [startMultiplayerGame:6166] startMultiplayerGame
+info    |19:30:09: [SendFireUp:4789] Sending NET_FIREUP
+info    |19:30:12: [gameLoad:3670] loading: multiplay/maps/10c-Stone-Jungle-v3w.gam
+info    |19:30:18: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230628_193018_skirmish.wzrp".

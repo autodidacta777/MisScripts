@@ -1,0 +1,12 @@
+//@version=5
+indicator("Doji Indicator", overlay=true)
+
+// Definir el tamaño del Doji
+dojiSize = input.int(10, title="Tamaño del Doji")
+
+// Identificar velas Doji
+doji = math.abs(close - open) <= dojiSize
+
+// Plotear el indicador
+plotshape(series=doji, location=location.belowbar, color=color.red, style=shape.labelup, title="Señal Doji", text="Doji")
+

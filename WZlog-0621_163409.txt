@@ -1,0 +1,48 @@
+--- Starting log [[WIN_USER_FOLDER]\OneDrive\Escritorio\Nueva carpeta\juegos-moviles-unity-322403af13af133a2b4242c286698a811e8f78e0\Warzone 2100\logs\WZlog-0621_163409.txt]---
+info    |16:34:10: [wzChangeFullscreenDisplayMode:2058] Changing fullscreen mode to [0] 1366x768
+info    |17:06:55: [run:7026] Switching map: WaterLoop (builtin: 1)
+error   |17:07:29: [readLobbyResponse:3240] Error while connecting to the lobby server: Connection timed out
+Make sure port 2100 can receive incoming connections.info    |17:07:41: [startMultiplayerGame:6166] startMultiplayerGame
+info    |17:07:42: [SendFireUp:4789] Sending NET_FIREUP
+info    |17:07:45: [gameLoad:3670] loading: multiplay/maps/10c-WaterLoop.gam
+info    |17:07:45: [loadGame:2925] Loaded script-generated map "multiplay/maps/10c-WaterLoop/" with random seed: 1360365936
+info    |17:07:46: [NETreplaySaveStart:185] Started writing replay file "replay/multiplay/20230621_170746_multiplay_p0.wzrp".
+info    |17:46:47: [run:7026] Switching map: WaterLoop (builtin: 1)
+error   |17:47:27: [readLobbyResponse:3240] Error while connecting to the lobby server: Connection timed out
+Make sure port 2100 can receive incoming connections.info    |17:47:52: [startMultiplayerGame:6166] startMultiplayerGame
+info    |17:47:53: [SendFireUp:4789] Sending NET_FIREUP
+info    |17:47:56: [gameLoad:3670] loading: multiplay/maps/10c-WaterLoop.gam
+info    |17:47:56: [loadGame:2925] Loaded script-generated map "multiplay/maps/10c-WaterLoop/" with random seed: 2587851315
+info    |17:47:57: [NETreplaySaveStart:185] Started writing replay file "replay/multiplay/20230621_174757_multiplay_p0.wzrp".
+info    |18:18:27: [displayGameOver:334] Game ended (duration: 1829)
+info    |18:22:56: [run:7026] Switching map: Sk-SandCastles (builtin: 1)
+info    |18:24:53: [run:7026] Switching map: Bloat (builtin: 1)
+error   |18:26:34: [readLobbyResponse:3240] Error while connecting to the lobby server: Connection timed out
+Make sure port 2100 can receive incoming connections.info    |18:27:45: [startMultiplayerGame:6166] startMultiplayerGame
+info    |18:27:46: [SendFireUp:4789] Sending NET_FIREUP
+info    |18:27:48: [gameLoad:3670] loading: multiplay/maps/5c-bloat.gam
+info    |18:27:50: [NETreplaySaveStart:185] Started writing replay file "replay/multiplay/20230621_182750_multiplay_p0.wzrp".
+info    |18:36:39: [run:7026] Switching map: Sk-Pyramidal (builtin: 1)
+info    |18:37:39: [run:7026] Switching map: Sk-LittleEgypt (builtin: 1)
+info    |18:39:49: [randomizeOptions:5740] Switching map: Roughness (builtin: 1)
+info    |18:40:03: [run:7026] Switching map: Sk-LittleEgypt (builtin: 1)
+error   |18:40:21: [readLobbyResponse:3240] Error while connecting to the lobby server: Connection timed out
+Make sure port 2100 can receive incoming connections.info    |18:52:18: [run:7026] Switching map: WaterLoop (builtin: 1)
+error   |18:52:37: [readLobbyResponse:3240] Error while connecting to the lobby server: Connection timed out
+Make sure port 2100 can receive incoming connections.info    |18:52:56: [startMultiplayerGame:6166] startMultiplayerGame
+info    |18:52:56: [SendFireUp:4789] Sending NET_FIREUP
+info    |18:52:59: [gameLoad:3670] loading: multiplay/maps/10c-WaterLoop.gam
+info    |18:52:59: [loadGame:2925] Loaded script-generated map "multiplay/maps/10c-WaterLoop/" with random seed: 1911879155
+info    |18:53:00: [NETreplaySaveStart:185] Started writing replay file "replay/multiplay/20230621_185300_multiplay_p0.wzrp".
+info    |19:42:36: [displayGameOver:334] Game ended (duration: 2975)
+info    |19:48:53: [run:7026] Switching map: Stone-Jungle-v3w-T1 (builtin: 0)
+error   |19:49:20: [readLobbyResponse:3240] Error while connecting to the lobby server: Connection timed out
+Make sure port 2100 can receive incoming connections.info    |19:49:27: [startMultiplayerGame:6166] startMultiplayerGame
+info    |19:49:28: [SendFireUp:4789] Sending NET_FIREUP
+info    |19:49:31: [gameLoad:3670] loading: multiplay/maps/10c-Stone-Jungle-v3w.gam
+info    |19:49:33: [NETreplaySaveStart:185] Started writing replay file "replay/multiplay/20230621_194933_multiplay_p0.wzrp".
+info    |19:56:05: [displayGameOver:334] Game ended (duration: 392)
+info    |19:57:36: [run:7026] Switching map: ntw_trail10pro2-T1 (builtin: 0)
+info    |19:57:44: [run:7026] Switching map: Stone-Jungle-v3w-T1 (builtin: 0)
+error   |19:58:10: [readLobbyResponse:3240] Error while connecting to the lobby server: Connection timed out
+Make sure port 2100 can receive incoming connections.

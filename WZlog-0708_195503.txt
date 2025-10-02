@@ -1,0 +1,9 @@
+--- Starting log [[WIN_USER_FOLDER]\OneDrive\Escritorio\Nueva carpeta\juegos-moviles-unity-322403af13af133a2b4242c286698a811e8f78e0\Warzone 2100\logs\WZlog-0708_195503.txt]---
+info    |19:55:05: [wzChangeFullscreenDisplayMode:2058] Changing fullscreen mode to [0] 1366x768
+info    |19:55:11: [gameLoad:3670] loading: savegames/skirmish/auto/Gamma_2023-07-05_204955.gam
+info    |19:56:21: [run:7026] Switching map: DustyMaze-FFA (builtin: 1)
+info    |19:57:02: [startMultiplayerGame:6166] startMultiplayerGame
+info    |19:57:03: [SendFireUp:4789] Sending NET_FIREUP
+info    |19:57:07: [gameLoad:3670] loading: multiplay/maps/4c-DustyMaze-FFA.gam
+info    |19:57:07: [loadGame:2925] Loaded script-generated map "multiplay/maps/4c-DustyMaze-FFA/" with random seed: 2558959031
+info    |19:57:11: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230708_195711_skirmish.wzrp".

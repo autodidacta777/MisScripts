@@ -1,0 +1,5 @@
+------------------------------------------------------------
+  Registro de juego
+  Sesión iniciada: 2023.04.11 23:42:25
+------------------------------------------------------------
+[ 2023.04.11 23:47:36 ] (question) Perderás todas tus selecciones. ¿Seguro que quieres cancelar esta sesión de creación de personaje?

@@ -1,0 +1,1229 @@
+--- Starting log [[WIN_USER_FOLDER]\OneDrive\Escritorio\juegos-moviles-unity-322403af13af133a2b4242c286698a811e8f78e0\Warzone 2100\logs\WZlog-1103_234012.txt]---
+info    |23:40:14: [wzChangeFullscreenDisplayMode:2058] Changing fullscreen mode to [0] 1366x768
+info    |23:40:45: [gameLoad:3670] loading: wrf/cam1/cam1a.gam
+info    |00:01:53: [gameLoad:3670] loading: wrf/cam1/cam1b.gam
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:19:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:19:43: [gameLoad:3670] loading: wrf/cam1/sub1-1.gam
+info    |00:20:53: [handleActiveEvent:3388] Window 1 restored
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:28:44: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:28:44: [gameLoad:3670] loading: wrf/cam1/sub1-2.gam
+error   |00:34:44: [intRunWidgets:1797] PlayerHasLost Or Won
+info    |00:34:57: [gameLoad:3670] loading: wrf/cam1/cam1a.gam
+info    |00:35:17: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 2_2023-11-04_001202.gam
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:44:15: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:44:15: [gameLoad:3670] loading: wrf/cam1/sub1-1.gam
+info    |00:44:15: [triggerEventStructBuilt:1213] Scripts not initialized yet
+info    |00:44:15: [triggerEventStructBuilt:1213] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1213 (scriptsReady), last script event: ''
+info    |00:44:39: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:44:39: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:44:39: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:44:39: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:44:39: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:44:39: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:44:39: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:44:39: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:44:39: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:44:39: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:44:39: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |00:44:39: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:44:39: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |00:44:39: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:44:39: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:44:39: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:44:39: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:44:39: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:30: [triggerEventSeen:1400] Scripts not initialized yet
+info    |00:57:30: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |00:57:31: [gameLoad:3670] loading: wrf/cam1/sub1-2.gam
+info    |00:57:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:57:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:57:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:57:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:57:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:57:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:57:56: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |00:57:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:57:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:57:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:57:56: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |00:57:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:57:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:57:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:58:47: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:58:47: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:58:47: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:58:47: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:58:47: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:58:47: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:58:47: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |00:58:47: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:58:47: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:58:47: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:58:47: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |00:58:47: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |00:58:47: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |00:58:47: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:02:37: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:02:37: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:02:37: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:02:37: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:02:37: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:02:37: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:02:37: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:02:37: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:02:37: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:02:37: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:02:37: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:02:37: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:04:20: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:04:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:04:20: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:04:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:04:20: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:04:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:04:20: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:04:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:04:20: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:04:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:04:20: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:04:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:05:27: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:05:27: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:06:31: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:06:31: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:06:31: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:06:31: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:06:31: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:06:31: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:06:31: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:06:31: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:06:31: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:06:31: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:06:31: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:06:31: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:08:03: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:08:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:08:03: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:08:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:08:03: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:08:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:08:03: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:08:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:08:03: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:08:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:08:03: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:08:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:09:09: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:09:09: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:09:09: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:09:09: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:09:09: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:09:09: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:09:09: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:09:09: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:09:09: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:09:09: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:09:09: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:09:09: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:12:18: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:12:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:12:18: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:12:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:12:18: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:12:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:12:18: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:12:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:12:18: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:12:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:12:18: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:12:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:13:25: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:13:25: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:13:25: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:13:25: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:13:25: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:13:25: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:13:25: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:13:25: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:13:25: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:13:25: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:13:25: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:13:25: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:25:56: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:25:56: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [triggerEventSeen:1400] Scripts not initialized yet
+info    |01:32:09: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |01:32:09: [gameLoad:3670] loading: wrf/cam1/sub1-3.gam
+info    |01:39:04: [orderDroidBase:1520] Cañón Ligero Víbora Semi-oruga cannot construct things!
+info    |01:39:04: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:39:04: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |01:39:04: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:39:04: [orderDroidBase:1520] Cañón Ligero Víbora Semi-oruga cannot construct things!
+info    |01:39:04: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:39:04: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |01:39:04: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:39:04: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |01:39:04: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:39:04: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |01:39:04: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:39:04: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |01:39:04: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:39:04: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |01:39:04: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+error   |01:41:32: [intRunWidgets:1797] PlayerHasLost Or Won
+info    |01:41:35: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 4_2023-11-04_011732.gam
+info    |01:42:23: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:42:23: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:42:23: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:42:23: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:42:23: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |01:42:23: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:42:23: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:42:23: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:42:23: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:42:23: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:42:23: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:42:23: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |01:44:31: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |01:44:31: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+error   |01:50:48: [intRunWidgets:1797] PlayerHasLost Or Won
+info    |01:50:50: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 4_2023-11-04_011732.gam
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:00:08: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:00:08: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:07:57: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:07:57: [gameLoad:3670] loading: wrf/cam1/sub1-3.gam
+info    |02:08:50: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |02:08:50: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:08:50: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |02:08:50: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:08:50: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:08:50: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:08:50: [orderDroidBase:1520] Torreta Sensor Víbora Semi-oruga cannot construct things!
+info    |02:08:50: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:08:50: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:08:50: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:08:50: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:08:50: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:08:50: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:08:50: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:08:50: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:08:50: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:09:58: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |02:09:58: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:09:58: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |02:09:58: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:09:58: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:09:58: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:09:58: [orderDroidBase:1520] Torreta Sensor Víbora Semi-oruga cannot construct things!
+info    |02:09:58: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:09:58: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:09:58: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:09:58: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:09:58: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:09:58: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:09:58: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:09:58: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:09:58: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:13:02: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |02:13:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:13:02: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |02:13:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:13:02: [orderDroidBase:1520] Torreta Sensor Víbora Semi-oruga cannot construct things!
+info    |02:13:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:13:02: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:13:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:13:02: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:13:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:13:02: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:13:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:03: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |02:14:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:03: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |02:14:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:03: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:14:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:03: [orderDroidBase:1520] Torreta Sensor Víbora Semi-oruga cannot construct things!
+info    |02:14:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:03: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:14:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:03: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:14:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:03: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:14:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:03: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:14:03: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:44: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |02:14:44: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:44: [orderDroidBase:1520] Incendiario Víbora Semi-oruga cannot construct things!
+info    |02:14:44: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:44: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:14:44: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:44: [orderDroidBase:1520] Torreta Sensor Víbora Semi-oruga cannot construct things!
+info    |02:14:44: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:44: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:14:44: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:44: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:14:44: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:44: [orderDroidBase:1520] Mortero Víbora Semi-oruga cannot construct things!
+info    |02:14:44: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:14:44: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:14:44: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:17:58: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:17:58: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:17:58: [orderDroidBase:1520] Torreta de Reparación Víbora Semi-oruga cannot construct things!
+info    |02:17:58: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+error   |02:18:29: [intRunWidgets:1797] PlayerHasLost Or Won
+info    |02:18:32: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 5_2023-11-04_021802.gam
+info    |02:19:08: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 4_2023-11-04_011732.gam
+info    |02:30:02: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:30:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:30:02: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:30:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:30:02: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:30:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:30:02: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:30:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:30:02: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:30:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:30:02: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:30:02: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:31:54: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:31:54: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:31:54: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:31:54: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:31:54: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:31:54: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:31:54: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:31:54: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:31:54: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:31:54: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:31:54: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:31:54: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:32:14: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:32:14: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:32:14: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:32:14: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:32:14: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:32:14: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:32:14: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:32:14: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:32:14: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:32:14: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:32:14: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:32:14: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:28: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:35:28: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:28: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:35:28: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:28: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:35:28: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:28: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:35:28: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:28: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:35:28: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:28: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:35:28: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:57: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:35:57: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:57: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:35:57: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:57: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:35:57: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:57: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:35:57: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:57: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:35:57: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:35:57: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:35:57: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:37:20: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:37:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:37:20: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:37:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:37:20: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:37:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:37:20: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:37:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:37:20: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:37:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:37:20: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:37:20: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:38:03: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 4_2023-11-04_011732.gam
+info    |02:41:32: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 4_2023-11-04_010731.gam
+info    |02:41:55: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:41:55: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:41:55: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:41:55: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:41:55: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:41:55: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:41:55: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:41:55: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:41:55: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:41:55: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:41:55: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:41:55: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:44:19: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:44:19: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:44:19: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:44:19: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:44:19: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:44:19: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:44:19: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:44:19: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:44:19: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:44:19: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:44:19: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:44:19: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:51:14: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:51:14: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:51:14: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:51:14: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:51:14: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:51:14: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:51:48: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 3_2023-11-04_005419.gam
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Ametralladora Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:55:51: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:55:51: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:00: [triggerEventSeen:1400] Scripts not initialized yet
+info    |02:57:00: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |02:57:01: [gameLoad:3670] loading: wrf/cam1/sub1-2.gam
+info    |02:57:01: [triggerEventStructBuilt:1213] Scripts not initialized yet
+info    |02:57:01: [triggerEventStructBuilt:1213] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1213 (scriptsReady), last script event: ''
+info    |02:57:18: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:57:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:57:18: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:57:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:57:18: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:57:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:57:18: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:57:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:57:18: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:57:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:57:18: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:57:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:57:18: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:57:18: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:58:06: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:58:06: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:58:06: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:58:06: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:58:06: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |02:58:06: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:58:06: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:58:06: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:58:06: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:58:06: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |02:58:06: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |02:58:06: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:00:22: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |03:00:22: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:00:22: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:00:22: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:00:22: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |03:00:22: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:00:22: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:00:22: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:00:22: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:00:22: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:00:22: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:00:22: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:05:10: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |03:05:10: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:05:10: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:05:10: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:05:10: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |03:05:10: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:05:10: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:05:10: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:05:10: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:05:10: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:05:10: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:05:10: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:05:55: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 4_2023-11-04_010731.gam
+info    |03:06:17: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:06:17: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:06:17: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:06:17: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:06:17: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |03:06:17: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:06:17: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:06:17: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:06:17: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:06:17: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:06:17: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:06:17: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:09:28: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:09:28: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:09:28: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:09:28: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:09:28: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:09:28: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:09:28: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:09:28: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:16:10: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 3_2023-11-04_005419.gam
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:18:28: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:18:28: [gameLoad:3670] loading: wrf/cam1/sub1-2.gam
+info    |03:18:52: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:18:52: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:18:52: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:18:52: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:18:52: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:18:52: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:18:52: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:18:52: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:18:52: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |03:18:52: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:18:52: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:18:52: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:18:52: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |03:18:52: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:18:52: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:18:52: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:29:53: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 3_2023-11-04_005419.gam
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [triggerEventSeen:1400] Scripts not initialized yet
+info    |03:31:43: [triggerEventSeen:1400] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/qtscript.cpp:1400 (scriptsReady), last script event: ''
+info    |03:31:43: [gameLoad:3670] loading: wrf/cam1/sub1-2.gam
+info    |03:35:30: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:35:30: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:35:30: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:35:30: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:35:30: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:35:30: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:35:30: [orderDroidBase:1520] Torreta de Reparación Víbora Ruedas cannot construct things!
+info    |03:35:30: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:35:30: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:35:30: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:35:30: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:35:30: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:35:30: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:35:30: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:35:30: [orderDroidBase:1520] Incendiario Víbora Ruedas cannot construct things!
+info    |03:35:30: [orderDroidBase:1520] Assert in Warzone: D:/a/warzone2100/warzone2100/src/src/order.cpp:1520 (isConstructionDroid(psDroid)), last script event: ''
+info    |03:38:23: [gameLoad:3670] loading: savegames/campaign/auto/Alpha 2_2023-11-04_001202.gam

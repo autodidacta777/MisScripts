@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title>
+
+</title>
+Pagina Ejemplo
+
+
+    </head>
+</html>
+    

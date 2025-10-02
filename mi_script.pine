@@ -1,0 +1,11 @@
+//@version=5 
+indicador("Mi indicador de Doji")
+
+//Definir tamaño del doji
+var float miVariable = 0.0 
+
+//Lógica de calculo
+miVariable := close + open
+
+//Plotear resultados
+plot(miVariable)

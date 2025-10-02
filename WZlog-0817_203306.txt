@@ -1,0 +1,10 @@
+--- Starting log [[WIN_USER_FOLDER]\OneDrive\Escritorio\Nueva carpeta\juegos-moviles-unity-322403af13af133a2b4242c286698a811e8f78e0\Warzone 2100\logs\WZlog-0817_203306.txt]---
+info    |20:33:07: [wzChangeFullscreenDisplayMode:2058] Changing fullscreen mode to [0] 1366x768
+info    |20:34:04: [run:7026] Switching map: Bloat (builtin: 1)
+info    |20:36:01: [startMultiplayerGame:6166] startMultiplayerGame
+info    |20:36:03: [SendFireUp:4789] Sending NET_FIREUP
+info    |20:36:07: [gameLoad:3670] loading: multiplay/maps/5c-bloat.gam
+info    |20:36:11: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230817_203611_skirmish.wzrp".
+info    |20:56:51: [run:7026] Switching map: Sk-Pyramidal (builtin: 1)
+info    |20:57:18: [run:7026] Switching map: Sk-Rush2 (builtin: 1)
+info    |20:58:15: [run:7026] Switching map: DEATH_CLAN_NTW-T1 (builtin: 0)

@@ -1,0 +1,14 @@
+2025-01-15 12:54:47:736|2|4|Session Break (Version 8.0.26.1)
+2025-01-15 12:54:51:884|1|4|Verifying license at primary server...
+2025-01-15 12:54:52:770|1|4|Type=Simulation State=Verified Start Date=31/12/2004 End Date=30/11/2099
+2025-01-15 12:54:55:215|1|4|Global simulation mode enabled
+2025-01-15 12:55:04:772|1|2|Using IS (is-us-nt-006.ninjatrader.com/31658)
+2025-01-15 12:55:04:839|1|4|Automated trading disabled
+2025-01-15 12:55:04:857|1|4|Auto connecting 'My CQG'...
+2025-01-15 12:55:04:940|1|2|My CQG: Primary connection=Connecting, Price feed=Connecting
+2025-01-15 12:55:05:303|1|32|Order entry hot keys disabled
+2025-01-15 12:55:05:305|1|4|Auto close enabled=False
+2025-01-15 12:55:10:704|1|4|Restoring workspace 'Untitled'...
+2025-01-15 12:55:17:073|0|2|My CQG: Network connection to the Order Routing System is unavailable. (Logon failed)
+2025-01-15 12:55:17:073|1|2|My CQG: Primary connection=Disconnected, Price feed=Disconnected
+2025-01-15 12:56:06:265|1|4|Workspace Untitled saved

@@ -1,0 +1,38 @@
+--- Starting log [[WIN_USER_FOLDER]\OneDrive\Escritorio\Nueva carpeta\juegos-moviles-unity-322403af13af133a2b4242c286698a811e8f78e0\Warzone 2100\logs\WZlog-0705_190838.txt]---
+info    |19:08:39: [wzChangeFullscreenDisplayMode:2058] Changing fullscreen mode to [0] 1366x768
+info    |19:12:58: [run:7026] Switching map: Sk-Pyramidal (builtin: 1)
+info    |19:13:13: [run:7026] Switching map: DustyMaze-FFA (builtin: 1)
+info    |19:14:49: [startMultiplayerGame:6166] startMultiplayerGame
+info    |19:14:50: [SendFireUp:4789] Sending NET_FIREUP
+info    |19:14:52: [gameLoad:3670] loading: multiplay/maps/4c-DustyMaze-FFA.gam
+info    |19:14:52: [loadGame:2925] Loaded script-generated map "multiplay/maps/4c-DustyMaze-FFA/" with random seed: 780305117
+info    |19:14:54: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230705_191454_skirmish.wzrp".
+info    |20:05:14: [run:7026] Switching map: DustyMaze-FFA (builtin: 1)
+info    |20:06:08: [startMultiplayerGame:6166] startMultiplayerGame
+info    |20:06:09: [SendFireUp:4789] Sending NET_FIREUP
+info    |20:06:12: [gameLoad:3670] loading: multiplay/maps/4c-DustyMaze-FFA.gam
+info    |20:06:12: [loadGame:2925] Loaded script-generated map "multiplay/maps/4c-DustyMaze-FFA/" with random seed: 799269443
+info    |20:06:14: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230705_200614_skirmish.wzrp".
+info    |20:14:36: [run:7026] Switching map: Sk-Valley (builtin: 1)
+info    |20:14:48: [run:7026] Switching map: DustyMaze-FFA (builtin: 1)
+info    |20:15:22: [startMultiplayerGame:6166] startMultiplayerGame
+info    |20:15:23: [SendFireUp:4789] Sending NET_FIREUP
+info    |20:15:26: [gameLoad:3670] loading: multiplay/maps/4c-DustyMaze-FFA.gam
+info    |20:15:26: [loadGame:2925] Loaded script-generated map "multiplay/maps/4c-DustyMaze-FFA/" with random seed: 788360286
+info    |20:15:28: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230705_201528_skirmish.wzrp".
+info    |20:33:40: [run:7026] Switching map: DustyMaze-2v2 (builtin: 1)
+info    |20:34:10: [randomizeOptions:5740] Switching map: Sk-SandCastles (builtin: 1)
+info    |20:34:20: [randomizeOptions:5740] Switching map: DEATH_CLAN_NTW-T1 (builtin: 0)
+info    |20:34:22: [randomizeOptions:5740] Switching map: Gamma (builtin: 1)
+info    |20:34:50: [startMultiplayerGame:6166] startMultiplayerGame
+info    |20:34:50: [SendFireUp:4789] Sending NET_FIREUP
+info    |20:34:52: [gameLoad:3670] loading: multiplay/maps/3c-Gamma.gam
+info    |20:34:54: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230705_203454_skirmish.wzrp".
+info    |20:38:50: [run:7026] Switching map: Gamma (builtin: 1)
+info    |20:39:01: [run:7026] Switching map: Monocot (builtin: 1)
+info    |20:39:17: [run:7026] Switching map: Gamma (builtin: 1)
+info    |20:39:50: [startMultiplayerGame:6166] startMultiplayerGame
+info    |20:39:51: [SendFireUp:4789] Sending NET_FIREUP
+info    |20:39:53: [gameLoad:3670] loading: multiplay/maps/3c-Gamma.gam
+info    |20:39:55: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230705_203955_skirmish.wzrp".
+info    |20:50:34: [handleActiveEvent:3388] Window 1 restored

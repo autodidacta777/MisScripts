@@ -1,0 +1,30 @@
+--- Starting log [[WIN_USER_FOLDER]\OneDrive\Escritorio\Nueva carpeta\juegos-moviles-unity-322403af13af133a2b4242c286698a811e8f78e0\Warzone 2100\logs\WZlog-0628_194951.txt]---
+info    |19:49:52: [wzChangeFullscreenDisplayMode:2058] Changing fullscreen mode to [0] 1366x768
+info    |19:50:29: [run:7026] Switching map: Stone-Jungle-v3w-T1 (builtin: 0)
+info    |19:51:02: [startMultiplayerGame:6166] startMultiplayerGame
+info    |19:51:03: [SendFireUp:4789] Sending NET_FIREUP
+info    |19:51:06: [gameLoad:3670] loading: multiplay/maps/10c-Stone-Jungle-v3w.gam
+info    |19:51:13: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230628_195113_skirmish.wzrp".
+info    |22:00:31: [displayGameOver:334] Game ended (duration: 7758)
+info    |22:19:33: [run:7026] Switching map: WaterLoop (builtin: 1)
+info    |22:20:07: [startMultiplayerGame:6166] startMultiplayerGame
+info    |22:20:08: [SendFireUp:4789] Sending NET_FIREUP
+info    |22:20:11: [gameLoad:3670] loading: multiplay/maps/10c-WaterLoop.gam
+info    |22:20:11: [loadGame:2925] Loaded script-generated map "multiplay/maps/10c-WaterLoop/" with random seed: 3663913286
+info    |22:20:16: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230628_222016_skirmish.wzrp".
+info    |22:33:36: [run:7026] Switching map: WaterLoop (builtin: 1)
+info    |22:33:46: [startMultiplayerGame:6166] startMultiplayerGame
+info    |22:33:47: [SendFireUp:4789] Sending NET_FIREUP
+info    |22:33:49: [gameLoad:3670] loading: multiplay/maps/10c-WaterLoop.gam
+info    |22:33:49: [loadGame:2925] Loaded script-generated map "multiplay/maps/10c-WaterLoop/" with random seed: 1801457970
+info    |22:33:53: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230628_223353_skirmish.wzrp".
+info    |23:26:35: [run:7026] Switching map: ntw_trail10pro2-T1 (builtin: 0)
+info    |23:26:40: [run:7026] Switching map: WaterLoop (builtin: 1)
+info    |23:27:48: [startMultiplayerGame:6166] startMultiplayerGame
+info    |23:27:49: [SendFireUp:4789] Sending NET_FIREUP
+info    |23:27:51: [gameLoad:3670] loading: multiplay/maps/10c-WaterLoop.gam
+info    |23:27:51: [loadGame:2925] Loaded script-generated map "multiplay/maps/10c-WaterLoop/" with random seed: 267072118
+info    |23:27:56: [NETreplaySaveStart:185] Started writing replay file "replay/skirmish/20230628_232756_skirmish.wzrp".
+info    |23:59:44: [makePlayerSpectator:2441] player: 0 (gameTime: 1908002)
+info    |00:01:00: [handleActiveEvent:3382] Window 1 minimized
+info    |00:04:12: [handleActiveEvent:3388] Window 1 restored

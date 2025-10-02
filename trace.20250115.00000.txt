@@ -1,0 +1,127 @@
+******************* Session Start (Version 8.0.26.1) *******************
+2025-01-15 12:54:53:390 InstallDir='C:\Program Files (x86)\NinjaTrader 8\'
+2025-01-15 12:54:53:391 UserDataDir='C:\Users\curac\OneDrive\Documentos\NinjaTrader 8\'
+2025-01-15 12:54:53:391 MachineID='95BFD3F130969AE34F467203D532E069'
+2025-01-15 12:54:53:392 OS='Microsoft Windows NT 10.0.22631.0'/'Win32NT'
+2025-01-15 12:54:53:392 OSLanguage='es-MX'
+2025-01-15 12:54:53:392 OSEnvironment='64bit'
+2025-01-15 12:54:53:395 Processors=6
+2025-01-15 12:54:53:395 ThreadPool: minWorkerThreads=6 maxWorkerThreads=32767 minCompletionPortThreads=6 maxCompletionPortThreads=1000
+2025-01-15 12:54:54:536 ProcessorSpeed=2.4 GHz
+2025-01-15 12:54:54:538 PhysicalMemory=4096 MB
+2025-01-15 12:54:54:614 DisplayAdapters=1/AMD Radeon(TM) Graphics
+2025-01-15 12:54:54:618 Monitors=2/1366x768|1280x720
+2025-01-15 12:54:54:624 .NET/CLR Version='4.8'/64bit
+2025-01-15 12:54:54:655 SqlCeVersion='4.0.8482.1'
+2025-01-15 12:54:54:659 ApplicationTimezone=EST +0 hour(s)
+2025-01-15 12:54:54:662 ApplicationTimezone=UTC -5 hour(s)
+2025-01-15 12:54:54:662 LocalTimezone=EST +0 hour(s)
+2025-01-15 12:54:54:667 LocalTimezone=UTC -5 hour(s)
+2025-01-15 12:54:55:211 DirectXRenderingHW
+2025-01-15 12:54:55:219 Copying custom assemblies...
+2025-01-15 12:54:55:322 Loading custom assemblies...
+2025-01-15 12:54:55:335 Loading C:\Users\curac\OneDrive\Documentos\NinjaTrader 8\bin\Custom\NinjaTrader.Custom.dll...
+2025-01-15 12:54:56:480 Loading C:\Users\curac\OneDrive\Documentos\NinjaTrader 8\bin\Custom\NinjaTrader.Vendor.dll...
+2025-01-15 12:54:56:741 Deleting temporary files...
+2025-01-15 12:54:56:903 Copying db and restoring templates...
+2025-01-15 12:54:57:018 Loading third party assemblies...
+2025-01-15 12:54:57:540 Cbi.Licence.Verify99: type=SimulationOnly state=Verified startDate=31/12/2004 endDate=30/11/2099 licensedProviders=' Barchart.com Coinbase E-Signal External IQFeed Kinetick Playback Simulator Custom0 Custom2 Custom3 Custom4 Custom6 Custom7 Custom8 Custom9 Custom10 Provider13 Custom14 Provider26 Custom15 Custom16 Custom17 Custom18 Custom19 Custom20 Custom21 Custom22 Custom23 Custom24 Custom25 Custom26 Custom27 Custom28 Custom29 Custom30 Custom31 Custom32 Custom33 Custom34 Custom35 Custom36 Custom37 Custom38 Custom39 FOREX.com Interactive Brokers Provider4 CQG FXCM Continuum Rithmic NinjaTrader NinjaTrader Continuum Rithmic for NinjaTrader Brokerage NinjaTrader FXCM cTrader TD AMERITRADE' licensedFeatures=' AdvancedStrategyManagement AutomatedTrading BasicEntry Charting SuperDom'
+2025-01-15 12:54:57:542 Initializing database...
+2025-01-15 12:54:57:547 Loading master instruments...
+2025-01-15 12:55:02:349 (Db) Cbi.DB.get_Current.CreateConnection.Start
+2025-01-15 12:55:02:355 (Db) Cbi.DB: connectionString='Data Source="C:\Users\curac\OneDrive\Documentos\NinjaTrader 8\db\NinjaTrader.sdf"; Flush Interval=1'
+2025-01-15 12:55:03:119 (Db) Cbi.DB.get_Current.CreateConnection.End
+2025-01-15 12:55:03:525 Loading instruments...
+2025-01-15 12:55:04:288 Loading accounts...
+2025-01-15 12:55:04:571 Loading users...
+2025-01-15 12:55:04:623 Downloading server info...
+2025-01-15 12:55:04:738 Starting instrument management...
+2025-01-15 12:55:04:746 Starting timer...
+2025-01-15 12:55:04:747 Creating file type watcher...
+2025-01-15 12:55:04:750 Setting ATI...
+2025-01-15 12:55:04:771 Server.HdsClient.Connect: type=IS server='is-us-nt-006.ninjatrader.com' port=31658 system='NT' useSsl=True
+2025-01-15 12:55:04:842 Connecting ATI server...
+2025-01-15 12:55:04:843 Server.AtiServer.Connect0
+2025-01-15 12:55:04:848 Server.AtiServer.Connect1: Port='36973'
+2025-01-15 12:55:04:851 Server.AtiServer.Connect2
+2025-01-15 12:55:04:906 (My CQG) Cbi.Connection.Connect0: status=Disconnected assembly=8.0.26.1 date=2025-01-15 runAsProcess=False
+2025-01-15 12:55:04:940 (My CQG) Cbi.Connection.ConnectionStatusCallback: status=Connecting priceStatus=Connecting previousStatus=Disconnected previousPriceStatus=Disconnected errorCode=NoError nativeError=''
+2025-01-15 12:55:04:947 (My CQG) Cbi.Connection.Connect1
+2025-01-15 12:55:04:956 Starting adapter server...
+2025-01-15 12:55:04:963 (My CQG) Cbi.Connection.Connect2
+2025-01-15 12:55:04:964 (My CQG) Cbi.Connection.Connect3
+2025-01-15 12:55:04:972 (My CQG) Cbi.Connection.CreateAccount: account='Sim101' displayName='Sim101' fcm='' denomination=UsDollar forexLotSize=10000
+2025-01-15 12:55:04:980 Starting bars dictionary...
+2025-01-15 12:55:04:984 (My CQG) Cbi.Account.OnConnectionStatus: account='Sim101' fcm='' status=Connecting previousStatus=Disconnected message=''
+2025-01-15 12:55:04:987 Starting recorder...
+2025-01-15 12:55:04:989 (My CQG) Cbi.Account.OnConnectionStatus.PositionExecutions: account='Sim101'
+2025-01-15 12:55:04:992 (My CQG) Cbi.Connection.Connect4
+2025-01-15 12:55:05:041 Starting server(s)...
+2025-01-15 12:55:05:154 Core.Globals.ApplicationStart.Commission: minVersion=1 maxVersion=3101
+2025-01-15 12:55:05:155 Core.Globals.ApplicationStart.InstrumentList: minVersion=1 maxVersion=260
+2025-01-15 12:55:05:155 Core.Globals.ApplicationStart.MasterInstrument: minVersion=1 maxVersion=7479
+2025-01-15 12:55:05:155 Core.Globals.ApplicationStart.Risk: minVersion=1 maxVersion=7354
+2025-01-15 12:55:05:155 Core.Globals.ApplicationStart.TradingHours: minVersion=1 maxVersion=4482
+2025-01-15 12:55:05:286 ChartHotKeys: Alerts='' DisableAllAlerts='' EnableAllAlerts='' DataSeries='Ctrl+F' Indicators='Ctrl+I' Strategies='Ctrl+S' Properties='Ctrl+T' CrosshairPointer='Ctrl+R' CrosshairLocal='Ctrl+Q' CrosshairGlobal='Ctrl+G' CrosshairGlobal2='Ctrl+N' CrosshairLock='Ctrl+L' AutoScaleAndReturn='' CyclePlotExecutions='Ctrl+E' ReloadHistoricalData='Ctrl+Shift+R' ReloadNinjaScript='F5' SaveChartImage='Alt+S' ShowDataBox='Ctrl+D' ShowChartTrader='' ShowChartTraderHidden='' ShowScrollBar='' SnapModeBar='' SnapModeBarPrice='' SnapModeDisabled='' SnapModePrice='' StayInDrawMode='' ZoomIn='Ctrl+Alt+Z' ZoomOut='Ctrl+Alt+O' BarSpacingPlus='Ctrl+Down' BarSpacingMinus='Ctrl+Up' BarWidthPlus='Alt+Down' BarWidthMinus='Alt+Up' Arc='Ctrl+F7' AndrewsPitchfork='Ctrl+F8' ArrowDown='Alt+F3' ArrowLine='Ctrl+F2' ArrowUp='Alt+F2' Diamond='Alt+F5' Dot='Alt+F6' Ellipse='Ctrl+F11' ExtendedLine='F4' FibonacciCircle='F11' FibonacciExtension='F9' FibonacciRetracement='F8' FibonacciTimeExtension='F10' GannFan='Ctrl+F9' HorizontalLine='F6' Line='F2' Path='Ctrl+4' Polygon='Alt+F10' VolumeProfile='Ctrl+3' Ray='F3' Rectangle='Ctrl+F12' RegressionChannel='Ctrl+F10' RemoveDrawingObjects='' RegionHighlightX='Shift+F1' RegionHighlightY='Shift+F2' RiskReward='Ctrl+F4' Ruler='Ctrl+F3' Square='Alt+F7' Text='F12' TimeCycles='Alt+F11' TrendChannel='Ctrl+2' Triangle='Ctrl+F6' TriangleDown='Alt+F9' TriangleUp='Alt+F8' VerticalLine='F7'
+2025-01-15 12:55:05:296 GlobalHotKeys: CloseWorkspace='' NextWorkspace='Shift+F3' PreviousWorkspace='' SaveWorkspace='' SaveAllWorkspaces='' NewAccountData='' NewTradePerformance='' NewAlertsLog='' NewBasicEntry='' NewChart='' NewFxBoard='' NewFxPro='' NewHotListAnalyzer='' NewLevel2='' NewMarketAnalyzer='' NewMarketWatch='' NewNews='' NewNinjaScriptEditor='' NewNinjaScriptOutput='' NewOrderTicket='' NewStrategyAnalyzer='' NewDynamicDom='' NewStaticDom='' NewTimeAndSales='' CancelAllOrders='' FlattenEverything='' OpenInstrumentManager='' OpenInstrumentList='' OpenDatabase='' OpenHotKeyManager='' OpenHistoricalData='' OpenCommission='' OpenRisk='' OpenTradingHoursManager='' OpenRemoveNinjaScript='' CloseOtherTabs='' CloseTab='' DuplicateInNewTab='' DuplicateInNewWindow='' Export='' Find='Ctrl+F' MoveToNewWindow='' Print='Ctrl+P' Share='Ctrl+Shift+S' LoadTemplate='' SaveTemplate='' SaveTemplateAsDefault=''
+2025-01-15 12:55:05:297 MarketAnalyzerHotKeys: AddBlankRow='' AddLabelRow='' Columns='' Alerts='' EnableAllAlerts='' DisableAllAlerts='' AutoSort='' RowFilter='' ReloadHistorical='Ctrl+Shift+R' ReloadNinjaScript='F5'
+2025-01-15 12:55:05:299 NinjaScriptEditorHotKeys: InsertCodeSnippet='F2' FindNext='F3' Compile='F5' GoToLine='Ctrl+G' CommentSelection='Ctrl+K' InlineSyntaxChecking='Ctrl+Alt+S' Save='Ctrl+S' Undo='Ctrl+Z' CollapseAllRegions='' ExpandAllRegions='' Redo='Ctrl+Y'
+2025-01-15 12:55:05:302 OrderEntryHotKeys: BuyAsk='' BuyBid='' BuyMarket='' SellAsk='' SellBid='' SellMarket='' BreakevenAtmStrategy='' BreakevenPosition='' CancelLastOrder='' CloseAtmStrategy='' ClosePosition='' DecreaseLastOrderPrice='' IncreaseLastOrderPrice='' ModifyLastOrder2Fill='' Reverse='' OcoOrder='Ctrl+Z' SimulatedOrder=''
+2025-01-15 12:55:05:303 SuperDomHotKeys: Center='' Columns='' Indicators='' ReloadAllHistoricalData='Ctrl+Shift+R' ReloadNinjaScript='F5'
+2025-01-15 12:55:05:303 OrderEntryHotKeys=disabled
+2025-01-15 12:55:05:305 AutoClose=disabled
+2025-01-15 12:55:06:140 (My CQG) Cbi.Connection.Connect5
+2025-01-15 12:55:06:171 (My CQG) CQG.Adapter.Connect: user='demo302460' mode='Simulation' useNativeOcoOrders=True includeFx=False version=7.0.707.0
+2025-01-15 12:55:06:531 (My CQG) NinjaTrader.Gui.ControlCenter.OnConnectionStatus: Provider8 status=Connecting priceStatus=Connecting previousStatus=Disconnected previousPriceStatus=Disconnected errorCode=NoError nativeError=''
+2025-01-15 12:55:06:537 (My CQG) NinjaTrader.Gui.ControlCenter.OnConnectionStatus: Provider8 status=Connecting priceStatus=Connecting previousStatus=Connecting previousPriceStatus=Connecting errorCode=NoError nativeError=''
+2025-01-15 12:55:07:193 PrimaryMonitorWPFDPIScale=1.00
+2025-01-15 12:55:10:103 Server.HdsClient.ProcessStartupInfo.Info0: Commissions=3 InstrumentLists=9 MasterInstruments=1107 Messages=4 Risks=1 RolloverCollection=247 TradingHours=61
+2025-01-15 12:55:10:600 (My CQG) CQG.Adapter.ConnectNow
+2025-01-15 12:55:10:763 (My CQG) CQG.Adapter.Connect9: dataServerRequestsTimeout=90
+2025-01-15 12:55:10:763 (My CQG) Cbi.Connection.Connect9 ok
+2025-01-15 12:55:14:570 (My CQG) CQG.Adapter.OnConnectionQualityChanged: serviceName='ApplicationLevelCommunicationError' quality='Unavailable' host=''
+2025-01-15 12:55:14:571 (My CQG) CQG.Adapter.OnConnectionQualityChanged1
+2025-01-15 12:55:15:879 (My CQG) CQG.Adapter.OnConnectionQualityChanged: serviceName='Order Routing' quality='Unavailable' host='demo.cqgtrader.com'
+2025-01-15 12:55:16:280 (My CQG) CQG.Adapter.OnConnectionQualityChanged: serviceName='Order Routing' quality='Unavailable' host='DEMO.CQGTRADER.COM'
+2025-01-15 12:55:16:518 (My CQG) CQG.Adapter.OnConnectionQualityChanged: serviceName='Order Routing' quality='Unavailable' host='sandbox.cqgtrader.com'
+2025-01-15 12:55:17:008 (My CQG) CQG.Adapter.OnConnectionQualityChanged: serviceName='Order Routing' quality='Unavailable' host='SANDBOX.CQGTRADER.COM'
+2025-01-15 12:55:17:035 (My CQG) CQG.Adapter.SessionManagerLogonCallback0
+2025-01-15 12:55:17:035 (My CQG) CQG.Adapter.SessionManagerCallback2
+2025-01-15 12:55:17:065 (My CQG) CQG.Adapter.Dispose
+2025-01-15 12:55:17:072 (My CQG) Cbi.Connection.ConnectionStatusCallback: status=Disconnected priceStatus=Disconnected previousStatus=Connecting previousPriceStatus=Connecting errorCode=LogOnFailed nativeError='Network connection to the Order Routing System is unavailable.'
+2025-01-15 12:55:17:073 (My CQG) Core.Connection.Statistics: connectAttempts=1/10932.7ms
+2025-01-15 12:55:17:080 (My CQG) Cbi.Account.OnConnectionStatus: account='Sim101' fcm='' status=Disconnected previousStatus=Connecting message=''
+2025-01-15 12:55:17:160 Flushing DB thread
+2025-01-15 12:55:17:224 (My CQG) NinjaTrader.Gui.ControlCenter.OnConnectionStatus: Provider8 status=Disconnected priceStatus=Disconnected previousStatus=Connecting previousPriceStatus=Connecting errorCode=LogOnFailed nativeError='Network connection to the Order Routing System is unavailable.'
+2025-01-15 12:55:18:310 (My CQG) NinjaTrader.Gui.ControlCenter.OnConnectionStatus.DispatcherInvoke: Provider8 status=Connecting priceStatus=Connecting previousStatus=Disconnected previousPriceStatus=Disconnected errorCode=NoError nativeError=''
+2025-01-15 12:55:18:329 NinjaTrader.Gui.ControlCenter.OnConnectionStatus: Using args status=Connecting
+2025-01-15 12:55:18:330 (My CQG) NinjaTrader.Gui.ControlCenter.OnConnectionStatus.DispatcherInvoke: Provider8 status=Connecting priceStatus=Connecting previousStatus=Connecting previousPriceStatus=Connecting errorCode=NoError nativeError=''
+2025-01-15 12:55:18:330 NinjaTrader.Gui.ControlCenter.OnConnectionStatus: Using args status=Connecting
+2025-01-15 12:55:18:668 (My CQG) NinjaTrader.Gui.ControlCenter.OnConnectionStatus.DispatcherInvoke: Provider8 status=Disconnected priceStatus=Disconnected previousStatus=Connecting previousPriceStatus=Connecting errorCode=LogOnFailed nativeError='Network connection to the Order Routing System is unavailable.'
+2025-01-15 12:55:18:668 NinjaTrader.Gui.ControlCenter.OnConnectionStatus: Using args status=Disconnected
+2025-01-15 12:55:30:994 Server.HdsClient.ProcessStartupInfo.Info1: Commissions=307,60ms InstrumentLists=15,79ms MasterInstruments=5920,56ms Messages=9942,92ms Risks=170,41ms RolloverCollection=3678,81ms TradingHours=847,63ms
+2025-01-15 12:55:31:000 Starting server message polling timer with interval 3600 seconds...
+2025-01-15 12:56:07:727 Shutting down NinjaTrader
+2025-01-15 12:56:07:728 Shutting down instrument management
+2025-01-15 12:56:07:733 Shutting down instrument threads
+2025-01-15 12:56:07:733 Shutting down BP thread
+2025-01-15 12:56:07:734 Shutting down recorder
+2025-01-15 12:56:07:775 Shutting down file type watcher
+2025-01-15 12:56:07:791 Shutting down ATI server
+2025-01-15 12:56:07:807 Shutting down auto trade component
+2025-01-15 12:56:07:817 Shutting down SMTP server
+2025-01-15 12:56:07:830 Shutting down adapter server
+2025-01-15 12:56:07:889 Shutting down server(s)
+2025-01-15 12:56:07:903 Shutting down mail thread
+2025-01-15 12:56:07:903 Shutting down sound thread
+2025-01-15 12:56:07:903 Shutting down timer
+2025-01-15 12:56:07:903 Shutting down alerts timer
+2025-01-15 12:56:07:908 Shutting down message timer
+2025-01-15 12:56:07:910 Shutting down db
+2025-01-15 12:56:07:915 Flushing DB thread
+2025-01-15 12:56:08:135 Shutting down bars dictionary
+2025-01-15 12:56:08:182 Shutting down license threads
+2025-01-15 12:56:08:200 Shutting down logs
+2025-01-15 12:56:08:216 Shutting down bars types
+2025-01-15 12:56:08:223 Shutting down UI threads
+2025-01-15 12:56:08:234 ************************ Session End ************************

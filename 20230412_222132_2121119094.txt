@@ -1,0 +1,9 @@
+------------------------------------------------------------
+  Registro de juego
+  Oyente: Arca Pures Leben
+  Sesión iniciada: 2023.04.12 22:21:32
+------------------------------------------------------------
+[ 2023.04.12 22:29:03 ] (info) Objetivo no válido. Este módulo solo puede seleccionar elementos de este grupo: <localized hint="Asteroid">Asteroide*.
+[ 2023.04.12 22:30:30 ] (question) ¿Desconectar este módulo?
+[ 2023.04.12 22:30:36 ] (notify) El objetivo (<localized hint="Abandoned Mining Colony">Colonia minera abandonada*) está demasiado lejos para poder usar tu <localized hint="Civilian Miner">Minero civil*; tiene que estar a menos de 10.000 metros.
+[ 2023.04.12 22:34:48 ] (question) ¿Seguro que quieres cerrar sesión y volver a la pantalla de selección de personaje?
